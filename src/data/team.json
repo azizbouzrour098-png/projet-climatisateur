@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "nom": "Ahmed Rachidi",
+    "poste": "Directeur Technique",
+    "photo": "/assets/images/team/ahmed.svg",
+    "bio": "15 ans d'expérience dans le froid commercial et résidentiel, avec une approche centrée sur la fiabilité.",
+    "linkedin": "",
+    "email": "contact@arfroid-climatisation.com"
+  },
+  {
+    "id": 2,
+    "nom": "Salma El Idrissi",
+    "poste": "Responsable Maintenance",
+    "photo": "/assets/images/team/salma.svg",
+    "bio": "Spécialiste des diagnostics préventifs, contrats d'entretien et suivi qualité des interventions.",
+    "linkedin": "",
+    "email": "maintenance@arfroid-climatisation.com"
+  },
+  {
+    "id": 3,
+    "nom": "Youssef Benali",
+    "poste": "Technicien Frigoriste Senior",
+    "photo": "/assets/images/team/youssef.svg",
+    "bio": "Expert en installation VRV, chambres froides et réglages de performance énergétique.",
+    "linkedin": "",
+    "email": "technique@arfroid-climatisation.com"
+  }
+]

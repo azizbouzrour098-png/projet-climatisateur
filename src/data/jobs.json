@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titre": "Technicien Climatisation",
+    "type": "CDI",
+    "lieu": "Casablanca",
+    "description": "Installation et maintenance de systèmes de climatisation chez nos clients particuliers et professionnels.",
+    "competences": ["Techniques frigorifiques", "Électricité", "Permis B"]
+  },
+  {
+    "id": 2,
+    "titre": "Frigoriste Maintenance",
+    "type": "CDD",
+    "lieu": "Rabat",
+    "description": "Diagnostic, entretien et dépannage d'équipements de réfrigération commerciale et chambres froides.",
+    "competences": ["Lecture de schémas", "Brasage", "Sens du service"]
+  },
+  {
+    "id": 3,
+    "titre": "Assistant Commercial Technique",
+    "type": "Stage",
+    "lieu": "Casablanca",
+    "description": "Appui aux devis, suivi clients, coordination des rendez-vous techniques et préparation des dossiers.",
+    "competences": ["Communication", "Organisation", "Pack Office"]
+  }
+]
