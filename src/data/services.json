@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "titre": "Climatisation résidentielle",
+    "description": "Installation et maintenance de systèmes split et multi-split pour maisons, appartements et villas.",
+    "icon": "AcUnit",
+    "image": "/assets/images/services/ac-home.jpg"
+  },
+  {
+    "id": 2,
+    "titre": "Climatisation commerciale",
+    "description": "Solutions fiables pour bureaux, commerces, hôtels et espaces professionnels à forte fréquentation.",
+    "icon": "Business",
+    "image": "/assets/images/services/ac-commercial.png"
+  },
+  {
+    "id": 3,
+    "titre": "Réfrigération professionnelle",
+    "description": "Chambres froides, vitrines réfrigérées et équipements frigorifiques pour préserver vos produits.",
+    "icon": "Kitchen",
+    "image": "/assets/images/services/ac-system.png"
+  },
+  {
+    "id": 4,
+    "titre": "Maintenance préventive",
+    "description": "Contrats d'entretien, nettoyage, contrôle d'étanchéité et optimisation énergétique de vos installations.",
+    "icon": "Build",
+    "image": "/assets/images/services/ac-maintenance.png"
+  },
+  {
+    "id": 5,
+    "titre": "Installation clé en main",
+    "description": "Étude technique, choix du matériel, pose soignée, mise en service et accompagnement utilisateur.",
+    "icon": "Engineering",
+    "image": "/assets/images/services/ac-product.jpg"
+  },
+  {
+    "id": 6,
+    "titre": "Dépannage urgent",
+    "description": "Intervention rapide pour pannes, fuites, défauts électriques et baisses de performance.",
+    "icon": "EmergencyShare",
+    "image": "/assets/images/services/ac-coldflow.jpg"
+  }
+]

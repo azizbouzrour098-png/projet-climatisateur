@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "client": "Marie D.",
+    "ville": "Casablanca",
+    "note": 5,
+    "texte": "Service impeccable, équipe professionnelle et réactive. L'installation a été propre et rapide.",
+    "photo": "/assets/images/clients/marie.svg"
+  },
+  {
+    "id": 2,
+    "client": "Omar B.",
+    "ville": "Rabat",
+    "note": 5,
+    "texte": "Très bon conseil technique, matériel performant et excellent suivi après la mise en service.",
+    "photo": "/assets/images/clients/omar.svg"
+  },
+  {
+    "id": 3,
+    "client": "Nadia K.",
+    "ville": "Mohammedia",
+    "note": 5,
+    "texte": "Le contrat de maintenance nous évite les mauvaises surprises. Une équipe sérieuse et ponctuelle.",
+    "photo": "/assets/images/clients/nadia.svg"
+  }
+]
