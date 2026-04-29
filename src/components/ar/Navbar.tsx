@@ -24,7 +24,9 @@ export function Navbar() {
     >
       <nav className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a href="/#accueil" className="flex items-center gap-3" aria-label="Accueil A.R Froid et Climatisation">
-          <img src="/assets/images/logo-alaa.png" alt="Logo A.R Froid et Climatisation" className="h-12 w-12 rounded-xl object-contain" />
+        <img src="/assets/images/logo-alaa.png" 
+          alt="Logo A.R Froid et Climatisation" 
+          className="h-12 w-12 rounded-xl object-contain transition-transform duration-300 hover:scale-145" />
           <span className="max-w-44 text-base font-extrabold leading-tight text-secondary sm:max-w-none sm:text-lg">
             A.R <span className="text-primary">Froid</span> et <span className="text-brand-gold">Climatisation</span>
           </span>
